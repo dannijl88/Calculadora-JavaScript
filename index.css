@@ -13,7 +13,7 @@ html{
 
 body{
     align-items: center;
-    background: linear-gradient(320deg, #eb92be, #ffef78, #63c9b4);
+    background: linear-gradient(to right, #ff7e5f, #feb47b);
     display: flex;
     font-family: "Dosis", sans-serif;
     font-display: swap;
@@ -78,7 +78,7 @@ body{
     border-radius: 16px;
     box-shadow: 0 4px 30px rgba(35, 35, 35, 0.1);
     color: #fff;
-    background: #d72889;
+    background: #2b3a67;
 }
 
 .calc-button:last-child:hover{
